@@ -1,0 +1,13 @@
+# Workflow
+# Should have name
+name: Hello
+# Jobs
+# Should be inside the workflow
+
+jobs:
+
+# Steps
+# Should be inside the job
+
+# Actions
+# Should be inside the steps
